@@ -68,7 +68,7 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
   * - [ ] Hit the first "Launch worker from browser"
     * - [ ] Check Toolbox code is correctly signed by starting a worker from the browser (no Java security warning)
     * - [ ] Worker connects to master
-  * - [] Master shows correct model checking result (similar to non-distributed) when worker terminates
+  * - [ ] Master shows correct model checking result (similar to non-distributed) when worker terminates
 
 ## Cloud Distributed TLC (requires Azure or AWS account)
 
