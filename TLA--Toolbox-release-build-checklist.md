@@ -19,6 +19,7 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
     * p2\org.eclipse.equinox.p2.engine\profileRegistry\DefaultProfile.profile\.data\.settings\org.eclipse.equinox.p2.artifact.repository.prefs
 * Start the Toolbox and wait for it to prompt to install an available update
 * - [ ] Install update and restart, Toolbox starts up correctly
+* Check new [update location mechanism](https://github.com/tlaplus/tlaplus/commit/1a20ddf94585c042dd21e575753c485f10b3f867) s.t. each release has its own/dedicated update URL
 
 ## Basic Functionality
 
