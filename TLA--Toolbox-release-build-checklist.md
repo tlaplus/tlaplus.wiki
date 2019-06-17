@@ -9,17 +9,10 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
 
 ## Update Manager
 
-* Install previous TLA<sup>+</sup>Toolbox release from [zip file](http://tla.msr-inria.inria.fr/tlatoolbox/products), i.e. if the upcoming release is 1.5.3, install 1.5.2.
-* Open and change the toolboxUpdate/uri to point to the upcoming release at "http\://lamport.org/tlatoolbox/staged/toolboxUpdate"
-  * `find . -iname *.prefs | xargs sed -i.bak 's/tlatoolbox\/toolboxUpdate/tlatoolbox\/staged\/toolboxUpdate/g'`
-  * or manually:
-    * p2\org.eclipse.equinox.p2.engine\org.eclipse.equinox.p2.artifact.repository.prefs
-    * p2\org.eclipse.equinox.p2.engine\org.eclipse.equinox.p2.metadata.repository.prefs
-    * p2\org.eclipse.equinox.p2.engine\profileRegistry\DefaultProfile.profile\.data\.settings\org.eclipse.equinox.p2.metadata.repository.prefs
-    * p2\org.eclipse.equinox.p2.engine\profileRegistry\DefaultProfile.profile\.data\.settings\org.eclipse.equinox.p2.artifact.repository.prefs
-* Start the Toolbox and wait for it to prompt to install an available update
-* - [ ] Install update and restart, Toolbox starts up correctly
-* Check new [update location mechanism](https://github.com/tlaplus/tlaplus/commit/1a20ddf94585c042dd21e575753c485f10b3f867) s.t. each release has its own/dedicated update URL
+* Beginning with the 1.6.0 TLA<sup>+</sup>Toolbox release, the p2 update site will be tied to a release number (e.g http://lamport.org/tlatoolbox/branches/1.6.0/toolboxUpdate/ ). For testing releases starting with 1.6.0:
+* - [ ] Check the preference-set [update location mechanism](https://github.com/tlaplus/tlaplus/commit/1a20ddf94585c042dd21e575753c485f10b3f867) to ensure that the release has its release-specific update URL.
+* For testing releases after 1.6.0:
+* - [ ] Start the Toolbox and wait for it to prompt to install an available update; install update and restart - Toolbox starts up correctly
 
 ## Basic Functionality
 
