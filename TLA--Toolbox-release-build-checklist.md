@@ -29,8 +29,7 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
   * - [ ] Restore previous revision of root module: Right click in editor > Replace With... > Previous from Local History
 
 * - [ ] Generate PDF: File > Produce PDF Version
-  * - [ ] PDF shows up in built-in viewer (default)
-  * - [ ] PDF shows up in external/system viewer: File > Preferences > TLA+ Preferences > PDF Viewer > Untick "Use built-in PDF viewer" followed by File > Produce PDF version
+  * - [ ] PDF shows up in external/system viewer
 
 * - [ ] Quick Access (Ctrl+Shift+A) opens up
   * - [ ] Resize Quick Access dialog and reopen, remembers size and position
