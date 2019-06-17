@@ -24,8 +24,8 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
 * - [ ] Generate PDF: File > Produce PDF Version
   * - [ ] PDF shows up in external/system viewer
 
-* - [ ] Quick Access (Ctrl+Shift+A) opens up
-  * - [ ] Resize Quick Access dialog and reopen, remembers size and position
+* - [ ] Quick Access (M1+Shift+A) opens up
+  * - [ ] Resize Quick Access dialog and reopen, remembers size and position **(This does not occur under macOS)**
   * - [ ] Quick Access dialog can open a spec, model and closed spec (tick Options > Show closed specs)
 
 * - [ ] Create a new model: TLC Model Checker > New Model...
