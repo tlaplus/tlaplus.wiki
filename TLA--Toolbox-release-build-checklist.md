@@ -29,7 +29,7 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
   * - [ ] Quick Access dialog can open a spec, model and closed spec (tick Options → Show closed specs - dialog must be closed and opened after this ticking to see change)
 
 * - [ ] Create a new model: TLC Model Checker → New Model...
-  * Declare **Proc** model parameter to be an untyped Set of Model Values: {p1,p2,p3,p4}
+  * Declare `Proc` model parameter to be an untyped Set of Model Values: `{p1,p2,p3,p4}`
 
 *  Run TLC on a model (takes about five minutes with two workers on a reasonably modern computer)
    * Reduce warning threshold: File > Preferences → TLA+ Preferences → “Minimum spec storage display in kb”
@@ -46,17 +46,18 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
 
 ## Error Trace
 
-* Add invariant **pc[p1] = pc[p2]** to DijkstraMutex model
+* Add invariant `pc[p1] = pc[p2]` to DijkstraMutex model
 * - [ ] Running TLC causes TLC Errors view to open up showing an error trace consisting out of two states
   * - [ ] Difference in state's variables indicated by coloring
 * Error-Trace Exploration
-  * - [ ] Add expression **pc[p1] = "Li0"** and then click Explore
+  * - [ ] Add expression `pc[p1] = "Li0"` and then click Explore
   * - [ ] Error trace correctly evaluates expression
   * - [ ] Restore removes exploration markers
 
 ## Distributed TLC
 
-* Set DijkstraMutex model to use distributed TLC: How to run section on the Model Overview tab and choose "Ad Hoc" in the combobox (might want to re-declare **Proc** to {p1,p2,p3})
+* Set DijkstraMutex model to use distributed TLC: How to run section on the Model Overview tab and choose "Ad Hoc" in the combobox (might want to re-declare `Proc` to `{p1,p2,p3}`)
+* Note that TLC must be run using Java 8, not Java 11 because Java Web Start has been removed from Java 11
 * Open web browser to http://localhost:10996
   * - [ ] Written instructions for distributed TLC show up
   * - [ ] Hit the first "Launch worker from browser"
@@ -67,9 +68,9 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
 ## Cloud Distributed TLC (requires Azure or AWS account)
 
 * Follow [help instructions](https://tla.msr-inria.inria.fr/tlatoolbox/doc/cloudtlc/index.html) to setup and run cloud distributed TLC
-* - [ ] Running model checking eventually causes the Toolbox to show a dialog that opens the system's webbrowser
+* - [ ] Running model checking eventually causes the Toolbox to show a dialog that opens the system's web browser
 * - [ ] Provided model checking lasts long enough, the browser shows a Munin page with OS and TLC statistics
-* - [ ] Upon termination, result email is sent to "Result mailto address"
+* - [ ] Upon termination, result email is sent to "Result mailto address" **ldq sez: using AWS: termination occurred, Munin page was reference-able, and MC.out before that; email was never sent and the instance never shut itself down**
   * - [ ] Attached MC.out can be loaded into the Toolbox on the "Model Checking Results" page of the Model Editor
 * - [ ] Cloud instance terminated successfully and does not continue to cost money
 
@@ -77,8 +78,8 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
 ## Help System
 
 * - [ ] About dialog shows correct version numbers and dates: Help > About
-* - [ ] Help system opens up correctly: Help > Dynamic Help > Contents
-* - [ ] Keyword search returns reasonable results: Help > Dynamic Help > Search > Search expression: "model"
+* - [ ] Help system opens up correctly: Help → Dynamic Help → Contents
+* - [ ] Keyword search returns reasonable results: Help → Dynamic Help → Search → Search expression: "model"
 * - [ ] Can navigate through help pages via links, images show up correctly
 
 ## TLAPS/TLAPM
