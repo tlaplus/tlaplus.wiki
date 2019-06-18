@@ -1,6 +1,6 @@
 # TLA<sup>+</sup> Toolbox release build checklist
 
-This checklist is by no means exhaustive but supposed to cover the main TLA<sup>+</sup> Toolbox functionality. Ideally, this list is checked on all provided platforms/architectures: Windows, Mac and Linux.
+This checklist is by no means exhaustive but supposed to cover the main TLA<sup>+</sup> Toolbox functionality. Ideally, this list is checked on all provided platforms/architectures: Windows, macOS and Linux.
 
 ## Startup
 
@@ -16,31 +16,31 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
 
 ## Basic Functionality
 
-* - [ ] Create a new spec: File > Open Spec > Add New Spec... > DijkstraMutex
+* - [ ] Create a new spec: File → Open Spec → Add New Spec... → DijkstraMutex
   * - [ ] Type in some PlusCal and translate to TLA<sup>+</sup> (copy&paste from below)
   * Modify the root module in the TLA+ editor
-  * - [ ] Restore previous revision of root module: Right click in editor > Replace With... > Previous from Local History
+  * - [ ] Restore previous revision of root module: Right click in editor: Replace With... → Previous from Local History
 
-* - [ ] Generate PDF: File > Produce PDF Version
+* - [ ] Generate PDF: File → Produce PDF Version
   * - [ ] PDF shows up in external/system viewer
 
 * - [ ] Quick Access (M1+Shift+A) opens up
   * - [ ] Resize Quick Access dialog and reopen, remembers size and position
-  * - [ ] Quick Access dialog can open a spec, model and closed spec (tick Options > Show closed specs)
+  * - [ ] Quick Access dialog can open a spec, model and closed spec (tick Options → Show closed specs)
 
-* - [ ] Create a new model: TLC Model Checker > New Model...
+* - [ ] Create a new model: TLC Model Checker → New Model...
   * Declare **Proc** model parameter to be an untyped Set of Model Values: {p1,p2,p3,p4}
 
 *  Run TLC on a model (takes about five minutes with two workers on a reasonably modern computer)
-   * Reduce auto-lock time to 1 minute: File > Preferences > TLA+ Preferences > TLC run auto-lock time (in minutes) > 1
-   * Reduce warning threshold: File > Preferences > TLA+ Preferences > “Minimum spec storage display in kb” > 
+   * Reduce warning threshold: File > Preferences → TLA+ Preferences → “Minimum spec storage display in kb”
+   * **ldq sez: There is no longer a model lock, and changing the minimum storage spec to 50KB had no user observable effect.**
    * - [ ] Click green run button in model editor, model checking starts, Threshold marker shows up, model is locked
-   * - [ ] Hit "F11" keystroke, model checking starts, Threshold marker shows up, model is locked
+   * - [ ] Hit "F11" keystroke (or TLC Model Checker → Run Model on macOS,) model checking starts, Threshold marker shows up, model is locked
 
 * - [ ] Rename a specification and check that it still opens up, all models are present
 
-* - [ ] Import an existing spec into the Toolbox: File > Open Spec > Add New Spec...
-* - [ ] Closing imported spec opens welcome view: File > Close spec
+* - [ ] Import an existing spec into the Toolbox: File → Open Spec → Add New Spec...
+* - [ ] Closing imported spec opens welcome view: File → Close spec
   * - [ ] Welcome view shows correct version number and date of upcoming release
 
 ## Error Trace
