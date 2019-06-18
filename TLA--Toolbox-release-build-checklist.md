@@ -60,7 +60,7 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
 * Note that TLC must be run using Java 8, not Java 11 because Java Web Start has been removed from Java 11
 * Open web browser to http://localhost:10996
   * - [ ] Written instructions for distributed TLC show up
-  * - [ ] Hit the first "Launch worker from browser"
+  * - [ ] Hit the first "Launch worker from browser"; on macOS it is easier to follow the instructions for a headless server as javaws doesn't get installed correctly in some Java 1.8 JREs.
     * - [ ] Check Toolbox code is correctly signed by starting a worker from the browser (no Java security warning)
     * - [ ] Worker connects to master
   * - [ ] Master shows correct model checking result (similar to non-distributed) when worker terminates
