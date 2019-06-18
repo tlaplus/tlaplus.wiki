@@ -78,6 +78,7 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
 ## Help System
 
 * - [ ] About dialog shows correct version numbers and dates: Help > About
+  * **ldq sez: still versioned at 1.5.8**
 * - [ ] Help system opens up correctly: Help → Dynamic Help → Contents
 * - [ ] Keyword search returns reasonable results: Help → Dynamic Help → Search → Search expression: "model"
 * - [ ] Can navigate through help pages via links, images show up correctly
