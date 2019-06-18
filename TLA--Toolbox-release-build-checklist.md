@@ -26,7 +26,7 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
 
 * - [ ] Quick Access (M1+Shift+A) opens up
   * - [ ] Resize Quick Access dialog and reopen, remembers size and position
-  * - [ ] Quick Access dialog can open a spec, model and closed spec (tick Options → Show closed specs)
+  * - [ ] Quick Access dialog can open a spec, model and closed spec (tick Options → Show closed specs - dialog must be closed and opened after this ticking to see change)
 
 * - [ ] Create a new model: TLC Model Checker → New Model...
   * Declare **Proc** model parameter to be an untyped Set of Model Values: {p1,p2,p3,p4}
@@ -42,6 +42,7 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
 * - [ ] Import an existing spec into the Toolbox: File → Open Spec → Add New Spec...
 * - [ ] Closing imported spec opens welcome view: File → Close spec
   * - [ ] Welcome view shows correct version number and date of upcoming release
+    * **ldq sez: still versioned at 1.5.8**
 
 ## Error Trace
 
@@ -49,14 +50,14 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
 * - [ ] Running TLC causes TLC Errors view to open up showing an error trace consisting out of two states
   * - [ ] Difference in state's variables indicated by coloring
 * Error-Trace Exploration
-  * - [ ] Add and Explore expression **pc[p1] = "Li0"**
+  * - [ ] Add expression **pc[p1] = "Li0"** and then click Explore
   * - [ ] Error trace correctly evaluates expression
   * - [ ] Restore removes exploration markers
 
 ## Distributed TLC
 
-* Set DijkstraMutex model to use distributed TLC: How to run section > Run in distributed mode > "ad hoc" (might want to re-declare **Proc** to {p1,p2,p3})
-* Open webbrowser on http://localhost:10996
+* Set DijkstraMutex model to use distributed TLC: How to run section on the Model Overview tab and choose "Ad Hoc" in the combobox (might want to re-declare **Proc** to {p1,p2,p3})
+* Open web browser to http://localhost:10996
   * - [ ] Written instructions for distributed TLC show up
   * - [ ] Hit the first "Launch worker from browser"
     * - [ ] Check Toolbox code is correctly signed by starting a worker from the browser (no Java security warning)
