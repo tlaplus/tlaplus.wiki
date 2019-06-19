@@ -70,7 +70,7 @@ This checklist is by no means exhaustive but supposed to cover the main TLA<sup>
 * Follow [help instructions](https://tla.msr-inria.inria.fr/tlatoolbox/doc/cloudtlc/index.html) to setup and run cloud distributed TLC
 * - [ ] Running model checking eventually causes the Toolbox to show a dialog that opens the system's web browser
 * - [ ] Provided model checking lasts long enough, the browser shows a Munin page with OS and TLC statistics
-* - [ ] Upon termination, result email is sent to "Result mailto address" **ldq sez: using AWS: termination occurred, Munin page was reference-able, and MC.out before that; email was never sent and the instance never shut itself down**
+* - [ ] Upon termination, result email is sent to "Result mailto address" **ldq sez: using AWS: termination occurred, Munin page was reference-able, and MC.out before that; the instance never shut itself down**
   * - [ ] Attached MC.out can be loaded into the Toolbox on the "Model Checking Results" page of the Model Editor
 * - [ ] Cloud instance terminated successfully and does not continue to cost money
 
